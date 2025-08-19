@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMU 同學會通知</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', '微軟正黑體', 'Microsoft JhengHei', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden md:flex md:flex-col">
+
+        <!-- Header Section -->
+        <div class="bg-teal-700 p-6 sm:p-8 text-white text-center rounded-t-xl">
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">TMU 722同學會直播視訊通知</h1>
+            <p class="mt-2 text-lg sm:text-xl font-light">親愛的TMU-722同學們</p>
+        </div>
+
+        <!-- Main Content Section -->
+        <div class="p-6 sm:p-8 space-y-8">
+
+            <!-- Introduction -->
+            <div class="bg-gray-50 p-6 rounded-lg shadow-sm border border-gray-200">
+                <p class="text-gray-800 text-lg leading-relaxed">
+                    雖然我們可能無法齊聚一堂，但我們希望能夠以特別的方式與大家一起分享這份喜悅與感動。這裡有兩件重要的事想告訴你：
+                </p>
+            </div>
+
+            <!-- Live Stream Section -->
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                <h2 class="text-2xl sm:text-3xl font-bold text-teal-800 mb-4 flex items-center">
+                    <!-- Live Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-3 text-red-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" />
+                    </svg>
+                    1. 同學會現場直播
+                </h2>
+                <p class="text-gray-700 leading-relaxed">
+                    在 <strong class="text-teal-800">8月31日</strong> 同學會當天，我們將在 <strong class="text-teal-800">TMU-722臉書社團</strong> 進行現場直播，帶大家一同感受現場氣氛，並訪問在場的同學。
+                </p>
+                <div class="mt-4 p-4 bg-teal-50 rounded-lg border border-teal-200">
+                    <p class="text-teal-900 font-semibold">直播頻道：</p>
+                    <a href="https://www.facebook.com/groups/311176712314448" target="_blank" class="text-blue-600 hover:text-blue-800 underline break-words">https://www.facebook.com/groups/311176712314448</a>
+                    <p class="mt-2 text-sm text-teal-800">
+                        <strong>重要提醒：</strong> 無法到場的同學，請務必加入此臉書社團，才能觀看現場直播。
+                    </p>
+                </div>
+            </div>
+
+            <!-- Video Call Section -->
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                <h2 class="text-2xl sm:text-3xl font-bold text-teal-800 mb-4 flex items-center">
+                    <!-- Video Call Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-3 text-green-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v2a2 2 0 002 2h4a2 2 0 002-2v-6h1v6a4 4 0 01-4 4H4a4 4 0 01-4-4V6h1zm10 0a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    2. LINE視訊打招呼
+                </h2>
+                <p class="text-gray-700 leading-relaxed">
+                    如果你想在同學會當天，透過LINE視訊與現場的同學們打招呼，請盡快與 <strong class="text-teal-800">王益暉</strong> 同學聯繫。
+                </p>
+                <p class="mt-2 text-gray-700 leading-relaxed">
+                    屆時在北醫集合時（大約PM 2:50 - 3:00），將會開設群組視訊與現場的同學們打招呼。
+                </p>
+                <div class="qrcode-container text-center mt-6">
+                    <p class="font-bold text-gray-800 mb-2">請使用 LINE 掃描以下 QR Code 加好友：</p>
+                    <!-- QR Code Image -->
+                    <img src="./images/qrcode.png" alt="qrcode.png" class="mx-auto rounded-lg shadow-lg max-w-xs w-full h-auto">
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-teal-800 p-4 text-center text-white text-sm rounded-b-xl">
+            <p>&copy; 2025 TMU-722 All Rights Reserved.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
